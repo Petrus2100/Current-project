@@ -1,0 +1,109 @@
+@charset "UTF-8";
+
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url('imagens/Design sem nome(1).jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; 
+  font-family: Arial, sans-serif;
+  height: 100vh;
+}
+
+h2, p {
+  margin: 10px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: rgba(16, 215, 82, 0.9); 
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: rgb(17, 16, 16);
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover:not(.active) {
+  background-color: #f0f0ed;
+}
+
+ul li a.active {
+  background-color: #04AA6D;
+  color: white;
+}
+
+.coin-menu {
+  background-color: rgba(0, 0, 255, 0.75); 
+  color: white;
+  padding: 30px;
+  max-width: 400px;
+  margin: 10% auto; 
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3); 
+  text-align: center;
+}
+
+form input[type="number"], form select {
+  padding: 8px;
+  width: 80%;
+  margin-top: 5px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+form input[type="submit"] {
+  background-color: #04AA6D;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form input[type="submit"]:hover {
+  background-color: #038d5a;
+}
+
+#img-site {
+  margin: 0;
+  padding: 0;
+  background-image: url('imagens/Design sem nome(1).jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; 
+  font-family: Arial, sans-serif;
+  height: 100vh;
+}
+
+section {
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.8); 
+  border-radius: 10px;
+  max-width: 600px;
+  margin: 20px auto; 
+}
+
+footer {
+  background-color: #675c47;
+  color: #efe5d0;
+  text-align: center;
+  padding: 15px;
+  margin: 0px 10px 10px 10px;
+}
+
