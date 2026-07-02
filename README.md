@@ -1,10 +1,10 @@
-# 💱 Currency Converter (Conversor de Moedas)
+# Currency Converter (Conversor de Moedas)
 
 Um sistema web simples e eficiente desenvolvido em Java para conversão de moedas em tempo real. O projeto utiliza a arquitetura MVC (Model-View-Controller) tradicional com Servlets e JSPs rodando no servidor Apache Tomcat 11.
 
 ---
 
-## 🚀 Funcionalidades
+## Funcionalidades
 
 * **Conversão Multimoedas:** Suporta conversões cruzadas entre as seguintes moedas:
   * Real Brasileiro (BRL)
@@ -21,7 +21,7 @@ Um sistema web simples e eficiente desenvolvido em Java para conversão de moeda
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 * **Java Core** (Versão 17 ou superior)
 * **Jakarta Servlet API 6.0** (Controlador do ciclo de vida da requisição)
